@@ -7,7 +7,7 @@ Assignment and Lab Tracker123
 
 ## Description
 
-A web application that helps university students
+A web application that helps university students ...
 manage assignments, programming labs, and deadlines.
 
 ## Planned Features
